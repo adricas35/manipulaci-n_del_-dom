@@ -1,3 +1,4 @@
+
 //Declaramos las variables
 const cajaUnica = document.getElementById('caja-unica');
 const titulo = document.querySelector(' #titulo2');
@@ -21,7 +22,6 @@ cajas.forEach((caja, index) => {
     caja.style.fontSize = '20px';
 }
 );
-
 
 
 
