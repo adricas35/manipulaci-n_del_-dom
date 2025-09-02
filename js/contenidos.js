@@ -14,7 +14,7 @@ titulo.innerText = "Manipulación de estilos css y clases con JavaScript"
 //Declaramos las variables 
 const cajas = document.querySelectorAll('.caja-contenidos');
 
-//Cambiar contenidos a elementos multiples
+//Cambiar contenidos a elementos multiples teniendo en cuenta 
 cajas.forEach((caja, index) => {
     caja.textContent = 'caja multiple número '+ index;
     caja.style.color = 'blue';
